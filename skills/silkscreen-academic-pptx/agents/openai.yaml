@@ -1,0 +1,7 @@
+interface:
+  display_name: "Silkscreen Academic PPTX"
+  short_description: "Restrained silkscreen + editorial academic decks (CN/EN, 3 palettes, 45-deg halftones, native Office/WPS fonts)"
+  default_prompt: "Use $silkscreen-academic-pptx to build a restrained silkscreen-style academic presentation deck with procedural 45-degree halftone textures, native Office/WPS typography, and automated font/aspect-ratio auditing."
+
+policy:
+  allow_implicit_invocation: true
