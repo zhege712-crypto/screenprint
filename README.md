@@ -7,12 +7,13 @@ matching speech pack.
 
 ![identity card](docs/identity-card.png)
 
-Two skills ship here:
+Three skills ship here:
 
 | Skill | What it does |
 |---|---|
 | [`screenprint`](skills/screenprint) | the engine: workflow, OOXML recipes, scripts, house identity |
 | [`screenprint-defense`](skills/screenprint-defense) | 答辩 variant: contribution-first structure, question bank, backup pages |
+| [`silkscreen-academic-pptx`](skills/silkscreen-academic-pptx) | standalone procedural deck kit: 3 curated 2-ink+1-accent palettes, isotropic 45° halftone CLI & `python-pptx` library, Office/WPS native CN/EN typography |
 
 The name is the style: the house identity is ink printed on warm paper — halftone dot screens,
 single-family stripes, ice marks on navy, registration rings.
@@ -47,6 +48,10 @@ skills/screenprint/
   scripts/                             probe, verify, diff, layout audit, ooxml ops, export, texture, contact sheet
 skills/screenprint-defense/
   SKILL.md, references/defense-playbook.md
+skills/silkscreen-academic-pptx/
+  SKILL.md, README.md, agents/openai.yaml
+  references/visual_system.md, references/typography_and_charts.md
+  scripts/silkscreen_cli.py, scripts/silkscreen_kit.py
 examples/decision-log.md               a real 30-slide deck, annotated
 ```
 
